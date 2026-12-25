@@ -11,7 +11,7 @@ const MAX_PLAYERS = 50;
 const players = new Map();
 const WORLD = 90;
 app.use(express.static('public'));
-app.get('/health', (_req, res) => res.json({ ok: true, players: players.size, maxPlayers: MAX_PLAYERS }));
+app.get('/health', (_req, res) => res.json({ ok: true, players: players.size, maxPlayers: MAX_PLAYERS });
 
 function spawn() {
   return { x: (Math.random() - 0.5) * 24, z: (Math.random() - 0.5) * 24 };
